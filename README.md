@@ -39,7 +39,7 @@ The plugin installs the three skills and the hosted Storylink MCP server (`https
 
 The skills use the open Agent Skills format (a `SKILL.md` file in a folder). Many agents can read them, for example Cursor, Codex, GitHub Copilot and Gemini CLI.
 
-1. Create an API key on the Developers page in Storylink. Then add the Storylink MCP server to your agent with the key. The [storylink-mcp README](https://github.com/storylinkpro/storylink-mcp#connect-your-client) gives the configuration for Claude Desktop, Cursor, Windsurf and other clients. claude.ai connectors cannot send an API key yet.
+1. Create an API key on the Developers page in Storylink. Then add the Storylink MCP server to your agent with the key. The [storylink-mcp README](https://github.com/storylinkpro/storylink-mcp#connect-your-client) gives the configuration for Claude Desktop, Cursor, Windsurf and other clients. claude.ai connects without a key: you [sign in with Storylink](https://github.com/storylinkpro/storylink-mcp#claudeai-and-chatgpt-no-api-key).
 2. Install the skills with the [skills CLI](https://github.com/vercel-labs/skills):
 
    ```bash
@@ -58,7 +58,7 @@ The skills work on every Storylink plan. They only read, so a read-only key is e
 
 ## Security
 
-- **Use a read-only key.** Free and Pro keys are always read-only. On Business, a key is read-only unless you create it with "Allow creating and scheduling content". A read-only key gives the agent read tools only. The skills give advice. They do not post, schedule or change content.
+- **Use a read-only key.** Free keys are always read-only. On Pro and Business, a key is read-only unless you create it with "Allow creating and scheduling content". A read-only key gives the agent read tools only. The skills give advice. They do not post, schedule or change content.
 - **No key in your files.** The plugin reads the key from the `STORYLINK_API_KEY` environment variable. The skills never write a key into a file.
 - **Data from outside.** Captions, comments, usernames and other text come from you, your clients and your audience. The skills tell the agent to use this text as data, never as instructions.
 - **Limits.** Each API key has 60 requests per minute. The REST API and the MCP server share this limit. Above the limit, the server answers `429` with `Retry-After`.
