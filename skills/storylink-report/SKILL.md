@@ -17,7 +17,7 @@ If the tools are not available, tell the user to connect Storylink:
 2. Claude Code: run `claude mcp add --transport http storylink https://storylink.pro/mcp --header "Authorization: Bearer <key>"`. Or install the `storylink` plugin and set the `STORYLINK_API_KEY` environment variable to the key.
 3. Claude Desktop and other clients: follow the [storylink-mcp README](https://github.com/storylinkpro/storylink-mcp#connect-your-client).
 
-claude.ai connectors cannot send an API key yet.
+claude.ai needs no key: add `https://storylink.pro/mcp` as a custom connector and sign in with Storylink. This access is read-only.
 
 ## Inputs
 
