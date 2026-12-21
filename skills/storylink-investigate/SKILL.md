@@ -13,7 +13,7 @@ This skill uses the Storylink MCP server. It uses the tools `whoami`, `get_summa
 
 If the tools are not available, tell the user to connect Storylink:
 
-1. Create an API key (`sl_live_…`) on the Developers page in Storylink. Every plan can create keys.
+1. Create an API key (`sl_live_…`) on the AI agents page in Storylink. Every plan can create keys.
 2. Claude Code: run `claude mcp add --transport http storylink https://storylink.pro/mcp --header "Authorization: Bearer <key>"`. Or install the `storylink` plugin and set the `STORYLINK_API_KEY` environment variable to the key.
 3. Claude Desktop and other clients: follow the [storylink-mcp README](https://github.com/storylinkpro/storylink-mcp#connect-your-client).
 
