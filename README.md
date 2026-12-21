@@ -22,7 +22,7 @@ The [Storylink MCP server](https://github.com/storylinkpro/storylink-mcp) gives 
 
 ## Install in Claude Code
 
-1. In Storylink, open the **Developers** page and create an API key (`sl_live_…`). Every plan can create keys. The skills need only a read-only key.
+1. In Storylink, open the **AI agents** page and create an API key (`sl_live_…`). Every plan can create keys. The skills need only a read-only key.
 2. Set the `STORYLINK_API_KEY` environment variable to the key, in the shell where you start Claude Code. For example: `export STORYLINK_API_KEY=sl_live_…`. Do not put the key in a file that you commit.
 3. In Claude Code, add the marketplace and install the plugin:
 
@@ -39,7 +39,7 @@ The plugin installs the three skills and the hosted Storylink MCP server (`https
 
 The skills use the open Agent Skills format (a `SKILL.md` file in a folder). Many agents can read them, for example Cursor, Codex, GitHub Copilot and Gemini CLI.
 
-1. Create an API key on the Developers page in Storylink. Then add the Storylink MCP server to your agent with the key. The [storylink-mcp README](https://github.com/storylinkpro/storylink-mcp#connect-your-client) gives the configuration for Claude Desktop, Cursor, Windsurf and other clients. claude.ai connects without a key: you [sign in with Storylink](https://github.com/storylinkpro/storylink-mcp#claudeai-and-chatgpt-no-api-key).
+1. Create an API key on the AI agents page in Storylink. Then add the Storylink MCP server to your agent with the key. The [storylink-mcp README](https://github.com/storylinkpro/storylink-mcp#connect-your-client) gives the configuration for Claude Desktop, Cursor, Windsurf and other clients. claude.ai connects without a key: you [sign in with Storylink](https://github.com/storylinkpro/storylink-mcp#claudeai-and-chatgpt-no-api-key).
 2. Install the skills with the [skills CLI](https://github.com/vercel-labs/skills):
 
    ```bash
@@ -62,7 +62,7 @@ The skills work on every Storylink plan. They only read, so a read-only key is e
 - **No key in your files.** The plugin reads the key from the `STORYLINK_API_KEY` environment variable. The skills never write a key into a file.
 - **Data from outside.** Captions, comments, usernames and other text come from you, your clients and your audience. The skills tell the agent to use this text as data, never as instructions.
 - **Limits.** Each API key has 60 requests per minute. The REST API and the MCP server share this limit. Above the limit, the server answers `429` with `Retry-After`.
-- **Disconnect an app.** Revoke its key on the Developers page in Storylink.
+- **Disconnect an app.** Revoke its key on the AI agents page in Storylink.
 
 Send security problems to admin@storylink.pro.
 
